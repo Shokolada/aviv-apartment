@@ -5,7 +5,7 @@ import { useEffect, useRef } from "react";
 const details = [
   { icon: "📐", label: "גודל", value: '40 מ"ר' },
   { icon: "🛏️", label: "חדרים", value: "2 (סלון + חדר שינה)" },
-  { icon: "👤", label: "מתאימה ל", value: "יחיד/ה" },
+  { icon: "👤", label: "מתאימה ל", value: "יחיד/ה או זוג" },
   { icon: "🪑", label: "ריהוט", value: "מרוהטת קומפלט" },
   { icon: "❄️", label: "מיזוג", value: "מזגן" },
 ];
@@ -55,7 +55,7 @@ export default function GeneralInfo() {
                 המחיר כולל: דירה מרוהטת קומפלט
               </p>
               <p className="text-gray-600 text-sm mt-1">
-                לא כולל: חשמל לפי קריאה (מונה נפרד), מס שמירה יישובי 140 &#8362; בחודש
+                לא כולל: חשמל לפי קריאה (מונה נפרד), מס שמירה יישובי 140 &#8362; בחודש, מים 75 &#8362; לאדם בחודש (150 &#8362; לזוג)
               </p>
             </div>
           </div>
