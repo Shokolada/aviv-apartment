@@ -1,6 +1,7 @@
 import Hero from "./components/Hero";
 import GeneralInfo from "./components/GeneralInfo";
 import ApartmentDetails from "./components/ApartmentDetails";
+import VideoTour from "./components/VideoTour";
 import Gallery from "./components/Gallery";
 import FAQ from "./components/FAQ";
 import Contact from "./components/Contact";
@@ -15,6 +16,7 @@ export default function Home() {
         <Hero />
         <GeneralInfo />
         <ApartmentDetails />
+        <VideoTour />
         <Gallery />
         <FAQ />
         <Contact />
